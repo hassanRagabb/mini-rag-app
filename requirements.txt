@@ -8,3 +8,6 @@ PyMuPDF==1.27.2.2
 langchain
 langchain-community
 langchain-text-splitters
+pymongo==4.10.1
+openai>=1.0.0
+sentence-transformers>=2.0.0

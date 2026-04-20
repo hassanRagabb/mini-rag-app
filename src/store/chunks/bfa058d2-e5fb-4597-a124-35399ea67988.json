@@ -1,0 +1,27 @@
+{
+  "chunk_id": "bfa058d2-e5fb-4597-a124-35399ea67988",
+  "project_id": "default",
+  "file_id": "sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+  "content": "transfer learning.\nImage Compression & Classification, PCA and Deep Learning\n•Applied PCA to compress Fashion-MNIST images (784 → 189 components, ~95% \nreduction).\n•Built and trained a Deep Neural Network on PCA features, achieving ~88% test \naccuracy.\n•Extended project with confusion matrix and accuracy curves to highlight \nclassification results.\nSparkStream Data Integration and Analysis, PyCharm, PySpark.\n• Data Processing and Cleaning.  \n• Data Transformation for Business Insights.",
+  "metadata": {
+    "producer": "Skia/PDF m145",
+    "creator": "FlowCV - https://flowcv.com",
+    "creationdate": "2026-03-25T17:02:39+00:00",
+    "source": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "file_path": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "total_pages": 2,
+    "format": "PDF 1.4",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "FlowCV – Online Resume Builder – https://flowcv.com",
+    "moddate": "2026-03-25T17:02:39+00:00",
+    "trapped": "",
+    "modDate": "D:20260325170239+00'00'",
+    "creationDate": "D:20260325170239+00'00'",
+    "page": 1
+  },
+  "order": 7,
+  "embedding": null,
+  "created_at": "2026-04-20T12:58:51.615971"
+}

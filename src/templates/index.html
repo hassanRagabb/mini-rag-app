@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>miniRAG</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>miniRAG</h1>
+            <p class="subtitle">Document Processing & Embedding</p>
+        </header>
+
+        <main>
+            <section class="project-section">
+                <div class="section-header">
+                    <h2>Projects</h2>
+                    <button id="createProjectBtn" class="btn btn-primary">+ New Project</button>
+                </div>
+                <div id="projectsList" class="projects-grid"></div>
+            </section>
+
+            <section id="projectDetails" class="project-details hidden">
+                <div class="section-header">
+                    <h2 id="currentProjectName">Project Files</h2>
+                    <button id="backToProjects" class="btn btn-secondary">← Back</button>
+                </div>
+
+                <div class="upload-section">
+                    <h3>Upload File</h3>
+                    <div class="upload-area" id="uploadArea">
+                        <input type="file" id="fileInput" accept=".txt,.pdf,.csv,.md" hidden>
+                        <div class="upload-content">
+                            <span class="upload-icon">📁</span>
+                            <p>Drag & drop or click to upload</p>
+                            <p class="upload-hint">Supported: txt, pdf, csv, md</p>
+                        </div>
+                    </div>
+                    <button id="uploadBtn" class="btn btn-primary" disabled>Upload File</button>
+                </div>
+
+                <div class="process-section">
+                    <h3>Process File</h3>
+                    <div class="form-group">
+                        <label>Select File:</label>
+                        <select id="fileSelect">
+                            <option value="">-- Select a file --</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Chunk Size:</label>
+                            <input type="number" id="chunkSize" value="500" min="50" max="2000">
+                        </div>
+                        <div class="form-group">
+                            <label>Overlap:</label>
+                            <input type="number" id="overlapSize" value="50" min="0" max="500">
+                        </div>
+                    </div>
+                    <button id="processBtn" class="btn btn-primary" disabled>Process & Embed</button>
+                </div>
+
+                <div class="chunks-section">
+                    <h3>Stored Chunks</h3>
+                    <button id="refreshChunks" class="btn btn-secondary">↻ Refresh</button>
+                    <div id="chunksContainer" class="chunks-list"></div>
+                </div>
+            </section>
+        </main>
+
+        <div id="toast" class="toast hidden"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

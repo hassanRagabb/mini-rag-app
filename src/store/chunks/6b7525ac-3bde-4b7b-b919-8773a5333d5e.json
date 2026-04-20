@@ -1,0 +1,27 @@
+{
+  "chunk_id": "6b7525ac-3bde-4b7b-b919-8773a5333d5e",
+  "project_id": "default",
+  "file_id": "sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+  "content": "Database for high-performance semantic search and MongoDB for persistent \ndocument metadata and chat history.\nPresent\n•Containerized the entire stack using Docker, managing microservices for the \nAPI, Vector DB, and NoSQL database to ensure environment consistency and easy \ndeployment.\nFinora AI – Financial Intelligence Platform, \nPython, FastAPI, PostgreSQL, LangChain, AI Agents, LLMs\n•Developed an AI-powered financial analysis platform using a multi-agent",
+  "metadata": {
+    "producer": "Skia/PDF m145",
+    "creator": "FlowCV - https://flowcv.com",
+    "creationdate": "2026-03-25T17:02:39+00:00",
+    "source": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "file_path": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "total_pages": 2,
+    "format": "PDF 1.4",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "FlowCV – Online Resume Builder – https://flowcv.com",
+    "moddate": "2026-03-25T17:02:39+00:00",
+    "trapped": "",
+    "modDate": "D:20260325170239+00'00'",
+    "creationDate": "D:20260325170239+00'00'",
+    "page": 0
+  },
+  "order": 3,
+  "embedding": null,
+  "created_at": "2026-04-20T12:58:51.530989"
+}

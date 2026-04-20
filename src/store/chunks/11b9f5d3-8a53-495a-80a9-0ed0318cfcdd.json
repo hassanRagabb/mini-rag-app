@@ -1,0 +1,27 @@
+{
+  "chunk_id": "11b9f5d3-8a53-495a-80a9-0ed0318cfcdd",
+  "project_id": "default",
+  "file_id": "sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+  "content": "•Designed scalable AI workflows for automated financial intelligence.\nCivicFlow — Multi-Agent AI Workflow System\n• Built an AI-driven multi-agent pipeline for automating business registration \nprocesses\n• Implemented RAG using FAISS and transformer embeddings for intelligent data \nretrieval \n• Extracted structured data from PDFs and images using OCR and document parsing \n• Integrated LLM orchestration, validation logic, and human-in-the-loop approval",
+  "metadata": {
+    "producer": "Skia/PDF m145",
+    "creator": "FlowCV - https://flowcv.com",
+    "creationdate": "2026-03-25T17:02:39+00:00",
+    "source": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "file_path": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "total_pages": 2,
+    "format": "PDF 1.4",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "FlowCV – Online Resume Builder – https://flowcv.com",
+    "moddate": "2026-03-25T17:02:39+00:00",
+    "trapped": "",
+    "modDate": "D:20260325170239+00'00'",
+    "creationDate": "D:20260325170239+00'00'",
+    "page": 1
+  },
+  "order": 5,
+  "embedding": null,
+  "created_at": "2026-04-20T12:57:31.531566"
+}

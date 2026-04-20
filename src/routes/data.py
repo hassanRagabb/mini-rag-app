@@ -4,6 +4,8 @@ import os
 from helpers.config import get_settings, Settings
 from controllers import DataController, ProjectController, ProcessController
 from .schema_validation.data import ProcessRequest
+from helpers.chunk_store import ChunkStore
+from services.embedding_service import EmbeddingService
 import aiofiles
 from models import ResponseSignal
 import logging
@@ -20,7 +22,6 @@ async def upload_data(project_id: str, file: UploadFile,
                       app_settings: Settings = Depends(get_settings)):
         
     
-    # validate the file properties
     data_controller = DataController()
 
     is_valid, result_signal = data_controller.validate_uploaded_file(file=file)
@@ -62,7 +63,8 @@ async def upload_data(project_id: str, file: UploadFile,
         )
     
 @data_router.post("/process/{project_id}")
-async def process_endpoint(project_id: str, process_request: ProcessRequest):
+async def process_endpoint(project_id: str, process_request: ProcessRequest,
+                           app_settings: Settings = Depends(get_settings)):
 
     file_id = process_request.file_id
     chunk_size = process_request.chunk_size
@@ -87,4 +89,39 @@ async def process_endpoint(project_id: str, process_request: ProcessRequest):
             }
         )
 
-    return file_chunks
+    chunk_data = [
+        {
+            "content": chunk.page_content,
+            "metadata": chunk.metadata,
+            "order": i
+        }
+        for i, chunk in enumerate(file_chunks)
+    ]
+
+    embedding_service = EmbeddingService.get_instance()
+    chunks_with_embeddings = embedding_service.embed_chunks(chunk_data)
+
+    chunk_store = ChunkStore(app_settings.store_chunks_path)
+    chunk_ids = chunk_store.save_chunks(project_id, chunks_with_embeddings, file_id)
+
+    return JSONResponse(
+        content={
+            "signal": ResponseSignal.FILE_PROCESS_SUCCESS.value,
+            "chunk_count": len(chunk_ids),
+            "chunk_ids": chunk_ids
+        }
+    )
+
+@data_router.get("/chunks/{project_id}")
+async def get_project_chunks(project_id: str,
+                             app_settings: Settings = Depends(get_settings)):
+    chunk_store = ChunkStore(app_settings.store_chunks_path)
+    chunks = chunk_store.get_chunks_by_project(project_id)
+    
+    return JSONResponse(
+        content={
+            "project_id": project_id,
+            "chunk_count": len(chunks),
+            "chunks": chunks
+        }
+    )

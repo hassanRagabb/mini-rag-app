@@ -1,0 +1,27 @@
+{
+  "chunk_id": "300c3c14-a1c2-490d-8633-344fdbf6ccdd",
+  "project_id": "default",
+  "file_id": "sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+  "content": "Tools & Platforms\nhuggingFace, Cloudera, Git & GitHub, Colab, VS Code\nConcepts\nArtificial intelligence, ML, Deep learning, GAN AI, \nagentic engineering, ETL, Data Modeling, DotNet Api\nProjects\nModular RAG Pipeline with Multi-Model Support\n•Architected a scalable Retrieval-Augmented Generation (RAG) system using a \nFactory Design Pattern to seamlessly switch between multiple LLM providers \n(including local Ollama servers).\n•Implemented a hybrid storage strategy by integrating Qdrant as a Vector",
+  "metadata": {
+    "producer": "Skia/PDF m145",
+    "creator": "FlowCV - https://flowcv.com",
+    "creationdate": "2026-03-25T17:02:39+00:00",
+    "source": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "file_path": "D:\\challengeAccepted\\agentic\\projects\\miniRag\\src\\assets/files\\default\\sq8df3vhsqe5_HassanRagab_AgentEngineer_resume.pdf",
+    "total_pages": 2,
+    "format": "PDF 1.4",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "FlowCV – Online Resume Builder – https://flowcv.com",
+    "moddate": "2026-03-25T17:02:39+00:00",
+    "trapped": "",
+    "modDate": "D:20260325170239+00'00'",
+    "creationDate": "D:20260325170239+00'00'",
+    "page": 0
+  },
+  "order": 2,
+  "embedding": null,
+  "created_at": "2026-04-20T12:57:31.526347"
+}
