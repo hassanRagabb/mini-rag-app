@@ -25,6 +25,11 @@ class Settings(BaseSettings):
 
     STORE_PATH: str = "store"
 
+    VECTOR_DB_PROVIDER: str = "PGVECTOR"
+    POSTGRESQL_URL: str = "postgresql://postgres:postgres@localhost:5432/minirag"
+    VECTOR_DB_DISTANCE_METHOD: str = "cosine"
+    VECTOR_DB_PGVEC_INDEX_THRESHOLD: int = 100
+
     model_config = SettingsConfigDict(
         env_file=".env", 
         env_file_encoding="utf-8",

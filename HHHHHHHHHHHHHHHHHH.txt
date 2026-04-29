@@ -1,0 +1,8 @@
+
+=========
+Stores is just the factory as class abstraction in cpp but the logic itself in controller and routes use it
+=========
+read upload the pdf to disktop then process it as chunks
+then store in mongo db using model as schema and  chunck model to get the data from mongo to embeding them in push function 
+connecto to qdrant and make embeding then push here nlp_router.post("/index/push/{project_id}")
+to search also in qdrant as ask qustions 

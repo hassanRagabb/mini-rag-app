@@ -7,12 +7,21 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 import json
 import os
+from services.vector_db_service import VectorDBService
 
+vector_db_service = None
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    global vector_db_service
+    try:
+        vector_db_service = VectorDBService.get_instance()
+        await vector_db_service.connect()
+    except Exception as e:
+        print(f"Warning: Could not connect to PostgreSQL: {e}")
     yield
-
+    if vector_db_service:
+        await vector_db_service.disconnect()
 
 app = FastAPI(lifespan=lifespan)
 
